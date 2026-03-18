@@ -1,0 +1,168 @@
+/* Reset Basico */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Estilizando o Header */
+header{
+    background: linear-gradient(to left, #285943, #77AF9C);
+    color: #D7FFF1;
+    padding: 50px;
+    text-align: center;
+}
+/* Estilizar o container dentro do Header */
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Estilizando o Menu */
+nav ul{
+    list-style: none;  /* Remover Marcadores */
+    display: flex;  /* Alinhar Horizontalmente */
+    gap: 30px;  /* Espaçamento entre itens */
+    margin-top: 20px;     /* Aumentar a margem superior */
+}
+nav a{
+    color: #D7FFF1; /* Muda a cor da fonte dos links */
+    text-decoration: none ;  /* remover sublinhado */
+    font-weight: bold;  /* Aumenta a largura da fonte */
+    padding: 8px 12px;  /* necessario para aparecer o efeito */
+     /* tempo de transição */
+    transition: all 0.5s ease;  /* é um efeito suave */
+}
+nav a:hover{  /* ao passar o mouse por cima */
+    text-decoration:underline ;
+    color: #285943;
+    background: #77AF9C;
+    border-radius: 8px;  /* arredondar os cantos */
+}
+
+/* Estilizando o body */
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Centralização Padrão */
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin:auto;
+}
+
+/* Estilizando o Main */
+main{
+    padding: 30px; /* Espaço interno */
+    text-align: center;
+}
+section{
+    margin-bottom: 30px;
+}
+article{
+    background: linear-gradient(to right, #285943, #77AF9C);
+    border-radius: 8px;
+    color: #D7FFF1;
+    padding: 20px;
+    margin-bottom: 15px;
+    
+}
+/* Estilizando o rodape - Footer */
+footer{
+    background: linear-gradient(to right, #285943, #77AF9C);
+    color: #D7FFF1;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Criando o Hero Section */
+.hero{
+    background: linear-gradient(to right, #285943, #77AF9C);
+    color: #D7FFF1;
+    padding: 50px 0;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.hero button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #D7FFF1;
+    color: #285943;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border-radius: 8px;
+}
+
+.hero button:hover{
+    background: #77AF9C;
+    color: #D7FFF1;
+    text-decoration: underline;
+    transform: translateY(-2px);
+}
+
+.villan{
+    padding: 30px 0;
+    background: linear-gradient(to right, #285943, #77AF9C);
+    color: #D7FFF1;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.villan button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #D7FFF1;
+    color: #285943;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    border-radius: 8px;
+}
+
+.villan button:hover{
+    background: #77AF9C;
+    color: #D7FFF1;
+    text-decoration: underline;
+    transform: translateY(-2px);
+}
+
+/* Estilizando a Seção Serviços */
+.servico{
+    background: linear-gradient(to right, #285943, #77AF9C);
+    color: #285943;
+    padding: 40px;
+    border-radius: 8px;
+}
+.grid-servicos{
+    display: grid; /* Ativa o sistema de layout grid */
+    /* Criando 3 colunas e cada coluna ocupando 1 fração do espaço disponivel */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.card{
+    background-color: #D7FFF1;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+    background: #77AF9C;
+    color: #D7FFF1;
+    border: 4px solid #285943;
+}
+.contatos{
+    background: linear-gradient(to right, #285943, #77AF9C);
+    padding: 40px 0;
+    text-align: center;
+    color: #D7FFF1;
+}
